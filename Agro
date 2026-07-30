@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Parte Sustentável</title>
+</head>
+
+<body>
+
+    <h1>Agro Parte Sustentável</h1>
+
+    <h2>O que é agricultura sustentável?</h2>
+
+    <p>
+        A agricultura sustentável busca produzir alimentos de forma responsável,
+        cuidando do meio ambiente e dos recursos naturais.
+    </p>
+
+    <h2>Práticas sustentáveis no campo</h2>
+
+    <p>
+        Existem diversas práticas que ajudam a preservar a natureza,
+        como a economia de água, a rotação de culturas e o uso consciente do solo.
+    </p>
+
+    <h2>Importância da sustentabilidade</h2>
+
+    <p>
+        A sustentabilidade no agronegócio é importante para garantir a produção
+        de alimentos no futuro, preservar a biodiversidade e reduzir os impactos
+        ambientais.
+    </p>
+
+    <h2>Conclusão</h2>
+
+    <p>
+        O agronegócio pode contribuir para um futuro melhor quando utiliza
+        tecnologias e práticas que respeitam o meio ambiente.
+    </p>
+
+</body>
+</html>
